@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font-family: system-ui, "Segoe UI", sans-serif; width: 290px;
+         padding: 16px; background:#0f1419; color:#e6edf3; margin:0; }
+  h3 { margin:0 0 4px; font-size:15px; }
+  .site { color:#8b949e; font-size:12px; margin-bottom:14px; word-break:break-all; }
+  button { width:100%; padding:11px; margin-top:8px; border:none; border-radius:8px;
+           font-size:14px; font-weight:600; cursor:pointer; }
+  #btnSite { background:#1f6feb; color:#fff; }
+  #btnAll  { background:#21262d; color:#e6edf3; }
+  #msg { margin-top:12px; font-size:12px; color:#8b949e; min-height:16px; line-height:1.5; }
+</style>
+</head>
+<body>
+  <h3>Export cookies.txt</h3>
+  <div class="site" id="site">…</div>
+  <button id="btnSite" type="button">Export this site</button>
+  <button id="btnAll" type="button">Export ALL cookies</button>
+  <div id="msg"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

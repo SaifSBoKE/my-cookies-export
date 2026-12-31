@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "My Cookies Export",
+  "version": "1.0",
+  "description": "Export my own cookies to a Netscape cookies.txt file. Personal / educational use.",
+  "permissions": ["cookies", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Export cookies"
+  }
+}
